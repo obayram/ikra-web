@@ -1,0 +1,6 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.5; }
+body { margin: 0; padding: 24px; }
+main { max-width: 26rem; margin: 0 auto; }
+label, input, button { display: block; width: 100%; box-sizing: border-box; font: inherit; }
+input, button { min-height: 44px; padding: 8px 12px; margin-block: 8px 16px; }
+[hidden] { display: none; }

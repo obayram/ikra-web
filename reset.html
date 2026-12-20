@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Yeni şifre</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Yeni şifre</h1>
+      <p id="status" role="status"></p>
+      <form id="form">
+        <label for="password">Yeni şifre (en az 8 karakter)</label>
+        <input id="password" type="password" minlength="8" maxlength="72" autocomplete="new-password" required />
+        <button>Şifreyi kaydet</button>
+      </form>
+    </main>
+    <script src="config.js"></script>
+    <script type="module">
+      import { resetPassword, tokenFromHash, MESSAGES } from './auth.js';
+
+      const form = document.getElementById('form');
+      const status = document.getElementById('status');
+      const token = tokenFromHash(location.hash);
+      const state = { token: null };
+      if (!token) {
+        form.hidden = true;
+        status.textContent = MESSAGES.otp_expired;
+      }
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+        const button = form.querySelector('button');
+        button.disabled = true;
+        status.textContent = '';
+        try {
+          await resetPassword(window.IKRA, token, form.password.value, state);
+          form.hidden = true;
+          status.textContent = 'Şifren değişti. Uygulamada yeni şifrenle giriş yapabilirsin.';
+        } catch (error) {
+          button.disabled = false;
+          status.textContent = MESSAGES[error.message] ?? MESSAGES.failed;
+        }
+      });
+    </script>
+  </body>
+</html>
