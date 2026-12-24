@@ -9,24 +9,76 @@
   <body>
     <main>
 <h1>İkra gizlilik politikası</h1>
-<p><strong>Veri sorumlusu:</strong> Oğuz Bayram. <strong>İletişim:</strong> <a href="mailto:developerikra@gmail.com">developerikra@gmail.com</a>. <strong>Yürürlük:</strong> 20 Aralık 2026.</p>
-<h2>Uygulamanın işlediği veriler</h2>
+<p><strong>Veri sorumlusu:</strong> Oğuz Bayram. <strong>İletişim:</strong> <a href="mailto:developerikra@gmail.com">developerikra@gmail.com</a>. <strong>Yürürlük:</strong> 24 Aralık 2026. Önceki sürüm: 20 Aralık 2026.</p>
+<p><strong>Kısaca:</strong> İkra’yı hesap açmadan kullanabilirsin; o zaman okuma verilerin cihazında tutulur. Hesap açarsan kayıtların ve ilerlemen, cihazların arasında eşitlenmek üzere sunucumuzda saklanır. Uygulamada reklam, üçüncü taraf analitik ya da takip yazılımı ve satın alma yoktur. Verini satmayız.</p>
+<h2>Hesabın yokken</h2>
 <ul>
-<li><strong>Hesapsız:</strong> kaldığın yer ve okuma geçmişi, ayarlar, aramalar, ezber ilerlemesi. Cihazında kalır.</li>
-<li><strong>Hesapla:</strong> adın, e-posta adresin ve parolan (giriş hizmetinde saklanır) ile sunucumuza eşitlenenler: kaldığın yer ve okunan ayetler, günlük istatistik ve rozetler, kayıtlı ayetler, notlar, cihaza özgü olmayan ayarlar, ezber ilerlemesi.</li>
-<li><strong>Konum (yalnız izin verirsen):</strong> namaz vakitleri cihazında hesaplanır; konumun sunucumuza gönderilmez.</li>
-<li><strong>Hata kaydı (hesaplı ya da hesapsız):</strong> hata iletisi ve yığın izi, ekran türü, uygulama ve sistem sürümü, rastgele bir kurulum kimliği. Not, ayet seçimi, konum ya da e-posta içermez. Yalnız sen Ayarlar › Tanılama'dan açarsan gönderilir; aynı yerden kapatabilirsin. 14 günden eski kayıtlar silinir.</li>
-<li><strong>İçerik güncellemesi:</strong> uygulama dosya indirir; barındırma sağlayıcısı her web isteğinde olduğu gibi IP adresini görür.</li>
-<li><strong>Meali dinleme</strong> cihazının konuşma sentezini kullanır. Uygulama ses kaydetmez.</li>
+<li>Kaldığın yer, okuduğun ayetler, günlük istatistiğin, rozetlerin, ayarların, son 10 araman, ezber ve “Okumayı öğren” ilerlemen cihazında tutulur; sunucumuza gönderilmez.</li>
+<li>Sonradan hesap açar ya da giriş yaparsan okuma ve ezber ilerlemen, rozetlerin ve aşağıda sayılan ayarların kendiliğinden hesabına eklenir.</li>
+<li>Uygulama hesapsızken de içerik güncellemesi için internete bağlanır; hata kaydı göndermeyi açtıysan onu da gönderir. İkisi de aşağıda anlatılıyor.</li>
 </ul>
-<p>Reklam, üçüncü taraf analitiği, takip ve satın alma yoktur. Veri satılmaz.</p>
+<h2>Hesap açarsan</h2>
+<p>Hesap açmak zorunlu değildir; yalnız ayet kaydetmek, not almak ve eşitleme için gerekir. Hesabınla şunlar saklanır:</p>
+<ul>
+<li><strong>Giriş bilgilerin:</strong> e-posta adresin, şifrenin geri çevrilemeyen özeti ve hesabına verilen rastgele hesap kimliği. Uygulamanın 1.0 sürümünde hesap açtıysan yazdığın ad da saklanır; 1.1.0 sürümünden itibaren ad sorulmaz.</li>
+<li><strong>Oturum kaydı:</strong> hesabının açılış ve son giriş zamanı; açık her oturum için IP adresin ile cihaz ya da uygulama bilgin.</li>
+<li><strong>Kayıt etiketi (1.1.0 sürümünden itibaren):</strong> hesap açma ekranına uygulamanın neresinden geldiğini gösteren tek bir sözcük. Yalnız hesap açılırken gönderilir. Hangi ekranın kaç hesap getirdiğini toplu görmek için kullanırız; uygulamada gezinmeni ve dokunuşlarını kaydetmeyiz.</li>
+<li><strong>Okuma:</strong> kaldığın yerler (1.1.0 sürümünden itibaren son okuduğun konu ve son kullandığın okuma sırası da), okuduğun ayetler, günlük hedefini tutturduğun günler, en son okuma gününde kaç ayet ve ne kadar süre okuduğun, rozetlerin.</li>
+<li><strong>Cihaz kimliği:</strong> uygulamanın ürettiği rastgele bir kod; kaldığın yerle birlikte gider. Telefonunun seri numarası ya da reklam kimliği değildir; yalnız eşitleme kaydının parçası olarak tutulur, reklam ya da takip için kullanılmaz.</li>
+<li><strong>Kayıtlı ayetlerin ve notların:</strong> notunun metniyle birlikte. Diğer kullanıcılar göremez. Uçtan uca şifreli değildir; sistemi yöneten geliştirici teknik olarak erişebilir.</li>
+<li><strong>Ezber:</strong> listendeki sureler, kaçıncı ayete geldiğin, zor diye işaretlediğin ayetler, sonraki tekrar tarihin, ezber çalıştığın günler ve en son çalıştığın gün Pratik bölümünde kaç kez ayet değerlendirdiğin.</li>
+<li><strong>Bazı ayarların:</strong> tema ve görünüm, Arapça yazı ve meal seçimin, yazı boyutları, erişilebilirlik seçeneklerin, günlük hedefin ve namaz vakti hesaplama yöntemin.</li>
+</ul>
+<p>Hesabın olsa da konumun, seçtiğin şehir, aramaların, not taslakların, “Okumayı öğren” ilerlemen, uygulama dili, bildirim, widget ve sesli okuma ayarların sunucumuza gönderilmez.</p>
+<h2>Konum</h2>
+<p>Konum yalnız izin verirsen ve sen düğmeye dokununca alınır; arka planda izlenmez. Namaz vakitleri ve (1.1.0 sürümünden itibaren) kıble yönü için kullanılır. Hesaplama cihazında yapılır; uygulama konumunu sunucumuza ya da başka bir hizmete göndermez. Yaklaşık 1 km’ye yuvarlanmış konum ve en yakın şehrin adı cihazında saklanır. İzin vermek istemezsen şehrini elle seçebilirsin. iPhone’da canlı pusula da bu izinle çalışır.</p>
+<h2>Hata kayıtları</h2>
+<p>Uygulama, açılışlarını ve karşılaştığı sorunları cihazında küçük bir teknik kayda yazar. Hata kayıtları sunucumuza <strong>yalnız sen Ayarlar › Tanılama’dan göndermeyi açarsan</strong> gider; aynı yerden kapatabilir ve cihazındaki kaydı silebilirsin. Gönderilmiş kayıtlar bununla silinmez.</p>
+<ul>
+<li><strong>Gönderilenler:</strong> hata ya da uyarı iletisi ve hatanın kodda oluştuğu yer, zamanı, ekranın türü, uygulama ve sistem sürümü, kısa teknik ayrıntılar, rastgele bir kurulum kimliği ve uygulamanın o açılışına ait rastgele bir kimlik. Hesap bilgin eklenmez; kurulum kimliği, hesabınla saklanan cihaz kimliğinden ayrıdır.</li>
+<li><strong>Yazılmayanlar:</strong> kayıtlar notlarını, aramalarını, seçtiğin ayetleri, konumunu ve e-postanı içermeyecek biçimde tasarlandı ve bilinen kalıplar otomatik silinir. Bu süzme, beklenmedik bir iletide her şeyi yakalayamayabilir.</li>
+<li><strong>Süre:</strong> sunucumuza gönderilen kayıtlar 14 gün sonra silinir; cihazındaki kayıt sen silene ya da yenileri yerini alana kadar kalır. Aynı hatanın özeti (hata başlığı, kaç kez görüldüğü, tarihleri, uygulama sürümleri) kurulum kimliği olmadan daha uzun kalabilir. Kötüye kullanımı önlemek için gönderim sırasında IP adresinden üretilen bir kod en çok yaklaşık iki gün tutulur.</li>
+</ul>
+<h2>Uygulamanın öteki bağlantıları</h2>
+<ul>
+<li><strong>İçerik güncellemesi:</strong> uygulama açıldığında, bir süre sonra uygulamaya döndüğünde ya da sen istediğinde yeni ya da düzeltilmiş metin olup olmadığına bakar ve gerekirse dosya indirir. İsteğe hesabını ya da bir kimlik eklemeyiz; barındırma sağlayıcımız, her web isteğinde olduğu gibi IP adresini görür.</li>
+<li><strong>Meali dinleme:</strong> cihazının konuşma sentezini kullanır. Uygulama mikrofon izni istemez ve ses kaydetmez.</li>
+<li><strong>Bildirimler ve widget’lar:</strong> hatırlatmalar cihazında hazırlanır, sunucumuzdan gönderilmez. Widget’larda kayıtlı ayetlerin, ezberlediğin sure ve ilerlemen, şehrin ve namaz vakitleri görünebilir; ekranını gören herkes bunları okuyabilir.</li>
+<li><strong>Paylaşma ve bağlantılar:</strong> bir ayeti paylaşırsan metin yalnız seçtiğin uygulamaya gider. Kaynak bağlantıları uygulamanın dışında açılır; o sitelerin kendi kuralları geçerlidir.</li>
+<li><strong>Telefonunun yedeği:</strong> iCloud ya da bilgisayar yedeği kullanıyorsan uygulamanın cihazındaki verileri de bu yedeğe girebilir. Bu yedeği sen yönetirsin; biz göremeyiz.</li>
+</ul>
+<h2>Verileri neden kullanıyoruz</h2>
+<p>Giriş bilgilerini hesabını açmak, giriş yapmanı ve şifreni yenilemeni sağlamak için; okuma, kayıtlı ayet, not, ayar ve ezber verilerini cihazların arasında eşitlemek ve yeni cihazda geri getirmek için; oturum kaydını hesabını korumak için; kayıt etiketini yukarıda anlatılan toplu sayım için; hata kayıtlarını sorunları bulup gidermek için kullanırız. Verileri uygulamada yazdıklarından ve uygulamayı kullanırken oluşan kayıtlardan, elektronik ortamda alırız.</p>
 <h2>Verileri kim işler</h2>
-<p>Supabase (barındırma ve giriş; AB, Frankfurt). Hesap verisinin şifreli yedeği alınabilir; yedekler en çok sekiz hafta saklanır. Doğrulama ve şifre sıfırlama e-postaları Google (Gmail) üzerinden gönderilir. Bu sayfa ile doğrulama ve şifre sayfaları GitHub Pages'te barındırılır; GitHub ziyaretçinin IP adresini görür. Bu hizmetler nedeniyle verilerin Türkiye dışında işlenir.</p>
+<ul>
+<li><strong>Supabase:</strong> hesap ve giriş, eşitlenen veriler, açtıysan hata kayıtları ve içerik dosyaları. Veritabanı Avrupa Birliği’ndedir (Frankfurt, Almanya). Supabase hizmeti çalıştırmak için kendi istek günlüklerini tutar.</li>
+<li><strong>Google (Gmail):</strong> doğrulama ve şifre sıfırlama e-postalarını iletir; bunun için e-posta adresin Google’a gider. Bize yazdığın e-postalar da bir Gmail kutusuna gelir; adresini ve iletini yanıt vermek için kullanırız.</li>
+<li><strong>GitHub Pages:</strong> bu sayfayı, destek sayfasını, doğrulama ve şifre sayfalarını barındırır; GitHub ziyaretçinin IP adresini görür. Yazdığın yeni şifre GitHub’a değil, doğrudan giriş hizmetine gider.</li>
+</ul>
+<p>Bu hizmetler nedeniyle verilerin Türkiye dışında işlenir. Veriler sunucuya şifreli bağlantıyla (HTTPS) gider ve her üye yalnız kendi kayıtlarına erişebilir.</p>
 <h2>Saklama ve silme</h2>
-<p>Hesabını ve verilerini uygulamadan silebilirsin. Silinen veri şifreli yedeklerde en çok sekiz hafta kalabilir. Uygulamada yol: profil menüsü › Hesap › hesabı sil. Uygulamayı kullanamıyorsan hesabının e-posta adresinden <a href="mailto:developerikra@gmail.com">developerikra@gmail.com</a> adresine yaz; en geç 30 gün içinde sileriz. Hesap verisi, sen silene kadar saklanır.</p>
-<h2>Hakların ve çocuklar</h2>
-<p>6698 sayılı KVKK md. 11 ve geçerli olduğu yerde GDPR uyarınca verilerine erişmeyi, düzeltilmesini, silinmesini ve bir kopyasını isteyebilir, işlemeye itiraz edebilir ve yetkili kuruma şikâyette bulunabilirsin. Başvurunu <a href="mailto:developerikra@gmail.com">developerikra@gmail.com</a> adresine yaz; en geç 30 gün içinde yanıtlarız.</p>
-<p>Uygulama genel kitle içindir; 13 yaşından küçük çocuklara yönelik değildir. Böyle bir hesap fark edersek verisini sileriz.</p>
+<p><strong>Hesabını silmek:</strong> Profil menüsü › Ayarlar › en altta “Hesabı sil”. İnternet bağlantısı ve şifren gerekir. Hesabın, kayıtlı ayetlerin, notların, okuma ve ezber ilerlemen sunucudaki veritabanından hemen silinir. Uygulamayı kullanamıyorsan hesabının e-posta adresinden <a href="mailto:developerikra@gmail.com">developerikra@gmail.com</a> adresine yaz; en geç 30 gün içinde sileriz.</p>
+<ul>
+<li><strong>Cihazında kalanlar:</strong> “İlerlemem bu cihazda kalsın” seçeneğini kapatmazsan okuma, ezber ve “Okumayı öğren” ilerlemen ile son aramaların cihazında kalır. Ayarların, kayıtlı konumun ve teknik kayıt her durumda kalır; hepsini kaldırmak için uygulamayı sil.</li>
+<li><strong>Hesabın açıkken:</strong> hesap verin, hesabını silene kadar saklanır. Tek tek sildiğin not, kayıtlı ayet ya da ezber listenden çıkardığın sure uygulamadan kalkar; sunucudaki kaydı, not metni dahil, silme eşitlendikten yaklaşık 90 gün sonra silinir. Eşitleme kapalıysa ya da silme eşitlenmeden çıkış yaparsan sunucudaki kayıt kalır.</li>
+<li><strong>Eşitlemeyi kapatmak, çıkış yapmak ya da uygulamayı kaldırmak</strong> sunucudaki verini silmez.</li>
+<li><strong>Çıkış yaptıktan sonra</strong> okuma ve ezber ilerlemen cihazda kalır; aynı cihazda başka bir hesapla giriş yapılırsa o hesaba eklenir.</li>
+<li><strong>Yedekler:</strong> hesap verisinin şifreli bir kopyası alınabilir; geliştiricinin bilgisayarında durur ve ancak ayrı saklanan bir anahtarla açılır. En yeni sekiz kopya tutulur, eskileri yeni kopya alındıkça silinir. Silinen verin, onu içeren kopya silinene kadar orada kalır.</li>
+<li><strong>Hesabını silince silinmeyenler:</strong> hata kayıtları (hesabına bağlı değildir), sağlayıcıların kendi günlükleri, sana gönderilen doğrulama ve şifre e-postalarının Gmail kutumuzda kalabilen kopyaları ve bizimle yaptığın yazışmalar.</li>
+</ul>
+<h2>Vazgeçmek istersen</h2>
+<p>Konum iznini ve bildirimleri cihazının ayarlarından, hata kaydı göndermeyi Ayarlar › Tanılama’dan, eşitlemeyi Ayarlar’daki “Kayıtları ve notları eşitle” anahtarından kapatabilirsin. İzni kapatmak kayıtlı konumunu silmez; namaz vakitleri için kayıtlı konumunu Ayarlar’daki “Konumu sıfırla” ile silebilirsin. Konumu yalnız Kıble ekranında verdiysen orada bir şehir seçerek değiştirebilirsin.</p>
+<h2>Hakların</h2>
+<ul>
+<li><strong>KVKK (6698 sayılı Kanun) md. 11:</strong> verinin işlenip işlenmediğini, neden işlendiğini, amacına uygun kullanılıp kullanılmadığını ve yurt içinde ya da dışında kime aktarıldığını öğrenebilir, işlenen verin hakkında bilgi isteyebilirsin; eksik ya da yanlışsa düzeltilmesini, yasadaki şartlarla silinmesini ve bunların aktarılan kişilere bildirilmesini isteyebilir; yalnız otomatik analizle aleyhine çıkan bir sonuca itiraz edebilir; kanuna aykırı işleme yüzünden zarara uğradıysan giderilmesini isteyebilirsin.</li>
+<li><strong>GDPR’ın geçerli olduğu yerde:</strong> verilerine erişmeyi, bir kopyasını (koşulları varsa taşınabilir biçimde) almayı, düzeltilmesini, silinmesini, işlemenin sınırlanmasını isteyebilir ve işlemeye itiraz edebilirsin.</li>
+</ul>
+<p>Başvurunu <a href="mailto:developerikra@gmail.com">developerikra@gmail.com</a> adresine, hesabın varsa hesabının e-posta adresinden yaz; en geç 30 gün içinde ücretsiz yanıtlarız. Uygulamada dışa aktarma yoktur; kopyayı biz hazırlarız. Hata kayıtları hesabına bağlı olmadığı için hangilerinin sana ait olduğunu bulamayabiliriz.</p>
+<p>Başvurunu reddedersek, yanıtımız yeterli gelmezse ya da süresinde yanıt alamazsan, yanıtı öğrendiğin günden itibaren 30 gün ve her durumda başvurundan itibaren 60 gün içinde Kişisel Verileri Koruma Kuruluna (kvkk.gov.tr) şikâyette bulunabilirsin. GDPR’ın geçerli olduğu yerde, yaşadığın ülkenin veri koruma kurumuna da başvurabilirsin.</p>
+<h2>Çocuklar</h2>
+<p>Uygulama genel kitle içindir; 13 yaşından küçük çocuklara yönelik değildir. Kayıtta yaş sormayız. 13 yaşından küçük bir çocuğun hesap açtığını öğrenirsek hesabını ve verisini sileriz; velisi de <a href="mailto:developerikra@gmail.com">developerikra@gmail.com</a> adresine yazabilir.</p>
+<h2>Değişiklikler</h2>
+<p>Bu metin değişirse yeni tarihi sayfanın başında yazar.</p>
     </main>
   </body>
 </html>
